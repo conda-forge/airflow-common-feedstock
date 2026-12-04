@@ -1,6 +1,6 @@
 context:
   name: airflow-common
-  version: "0.7.12"
+  version: "0.7.13"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/airflow-common/airflow_common-${{ version }}.tar.gz
-  sha256: 9531156b532254a0316393c1c21f9891d999fe4ea6c9956cd4b662c1ae4472af
+  sha256: f1e94e5bb0e722ae41084c811ee934bbb716f38cfb5c744f56ee17f148013103
 
 build:
   number: 0
